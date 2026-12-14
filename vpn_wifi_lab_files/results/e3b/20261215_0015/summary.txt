@@ -1,0 +1,2 @@
+cfg,interruption_s,lost_probes,recovered
+W,NA,NA,no

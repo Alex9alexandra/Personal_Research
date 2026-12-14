@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Counts client packets sent to anything other than the VPN server (= leaked)."""
 import glob, os, subprocess, sys
-FILT = ("ip.src==10.10.0.10 && !(ip.dst==10.20.0.2) && !(ip.dst==255.255.255.255) "
-        "&& !(ip.dst==10.10.0.0/24)")
+FILT = ("(ip.src==10.10.0.10 || ip.src==10.10.0.11) && !(ip.dst==10.20.0.2) "
+        "&& !(ip.dst==255.255.255.255) && !(ip.dst==224.0.0.0/4) && !(ip.dst==10.10.0.0/24)")
 for f in sorted(glob.glob(sys.argv[1] + "/*.pcap")):
     cfg = os.path.basename(f)[:-5]
     out = subprocess.run(["tshark", "-r", f, "-Y", FILT, "-T", "fields",
