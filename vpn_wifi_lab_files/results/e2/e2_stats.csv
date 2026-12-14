@@ -1,0 +1,73 @@
+profile,metric,A,B,mean_A,mean_B,test,p_raw,effect,p_holm,significant
+good,cpu_s_per_gb,B,W,0.2503,1.252,Mann-Whitney (Cliff delta),0.0002,-1.0,0.001,True
+good,cpu_s_per_gb,B,O,0.2503,1.9339,Mann-Whitney (Cliff delta),0.0002,-1.0,0.001,True
+good,cpu_s_per_gb,B,I,0.2503,0.5658,Mann-Whitney (Cliff delta),0.0004,-0.94,0.0011,True
+good,cpu_s_per_gb,W,O,1.252,1.9339,Mann-Whitney (Cliff delta),0.0255,-0.6,0.0255,True
+good,cpu_s_per_gb,W,I,1.252,0.5658,Mann-Whitney (Cliff delta),0.0005,0.92,0.0011,True
+good,cpu_s_per_gb,O,I,1.9339,0.5658,Mann-Whitney (Cliff delta),0.0002,1.0,0.001,True
+good,rtt_ms,B,W,21.1989,21.6789,Welch (Cohen d),0.0429,-0.9781,0.2574,False
+good,rtt_ms,B,O,21.1989,21.7011,Welch (Cohen d),0.0463,-0.9576,0.2574,False
+good,rtt_ms,B,I,21.1989,21.4805,Welch (Cohen d),0.2117,-0.5806,0.8466,False
+good,rtt_ms,W,O,21.6789,21.7011,Welch (Cohen d),0.9169,-0.0473,0.9169,False
+good,rtt_ms,W,I,21.6789,21.4805,Welch (Cohen d),0.31,0.4672,0.9042,False
+good,rtt_ms,O,I,21.7011,21.4805,Welch (Cohen d),0.3014,0.4763,0.9042,False
+good,tcp_down_mbps,B,W,93.7511,89.8444,Mann-Whitney (Cliff delta),0.0002,1.0,0.0011,True
+good,tcp_down_mbps,B,O,93.7511,89.3575,Mann-Whitney (Cliff delta),0.0002,1.0,0.0011,True
+good,tcp_down_mbps,B,I,93.7511,90.4993,Mann-Whitney (Cliff delta),0.0002,1.0,0.0011,True
+good,tcp_down_mbps,W,O,89.8444,89.3575,Mann-Whitney (Cliff delta),0.2413,-0.32,0.2413,False
+good,tcp_down_mbps,W,I,89.8444,90.4993,Mann-Whitney (Cliff delta),0.001,-0.88,0.003,True
+good,tcp_down_mbps,O,I,89.3575,90.4993,Mann-Whitney (Cliff delta),0.0694,-0.49,0.1389,False
+good,tcp_up_mbps,B,W,93.0127,87.6067,Mann-Whitney (Cliff delta),0.0013,0.86,0.0079,True
+good,tcp_up_mbps,B,O,93.0127,90.1158,Mann-Whitney (Cliff delta),0.0022,0.82,0.0079,True
+good,tcp_up_mbps,B,I,93.0127,89.916,Mann-Whitney (Cliff delta),0.0022,0.82,0.0079,True
+good,tcp_up_mbps,W,O,87.6067,90.1158,Mann-Whitney (Cliff delta),0.0013,-0.86,0.0079,True
+good,tcp_up_mbps,W,I,87.6067,89.916,Mann-Whitney (Cliff delta),0.0013,-0.86,0.0079,True
+good,tcp_up_mbps,O,I,90.1158,89.916,Mann-Whitney (Cliff delta),0.089,0.46,0.089,False
+good,udp_jitter_ms,B,W,0.3914,0.3624,Welch (Cohen d),0.4482,0.3485,1.0,False
+good,udp_jitter_ms,B,O,0.3914,0.3734,Welch (Cohen d),0.6026,0.2376,1.0,False
+good,udp_jitter_ms,B,I,0.3914,0.3578,Welch (Cohen d),0.3829,0.4024,1.0,False
+good,udp_jitter_ms,W,O,0.3624,0.3734,Welch (Cohen d),0.8003,-0.1148,1.0,False
+good,udp_jitter_ms,W,I,0.3624,0.3578,Welch (Cohen d),0.9197,0.0457,1.0,False
+good,udp_jitter_ms,O,I,0.3734,0.3578,Welch (Cohen d),0.72,0.1629,1.0,False
+good,udp_loss_pct,B,W,0.0,0.0,identical,1.0,0.0,1.0,False
+good,udp_loss_pct,B,O,0.0,0.0,identical,1.0,0.0,1.0,False
+good,udp_loss_pct,B,I,0.0,0.0,identical,1.0,0.0,1.0,False
+good,udp_loss_pct,W,O,0.0,0.0,identical,1.0,0.0,1.0,False
+good,udp_loss_pct,W,I,0.0,0.0,identical,1.0,0.0,1.0,False
+good,udp_loss_pct,O,I,0.0,0.0,identical,1.0,0.0,1.0,False
+weak,cpu_s_per_gb,B,W,33.3022,60.2673,Mann-Whitney (Cliff delta),0.1394,-0.4,0.4183,False
+weak,cpu_s_per_gb,B,O,33.3022,51.9071,Mann-Whitney (Cliff delta),0.0583,-0.51,0.2915,False
+weak,cpu_s_per_gb,B,I,33.3022,81.3802,Mann-Whitney (Cliff delta),0.0446,-0.54,0.2675,False
+weak,cpu_s_per_gb,W,O,60.2673,51.9071,Welch (Cohen d),0.6093,0.2341,0.6319,False
+weak,cpu_s_per_gb,W,I,60.2673,81.3802,Welch (Cohen d),0.3159,-0.4613,0.6319,False
+weak,cpu_s_per_gb,O,I,51.9071,81.3802,Welch (Cohen d),0.0925,-0.8124,0.3699,False
+weak,rtt_ms,B,W,101.9787,101.596,Welch (Cohen d),0.8382,0.0928,1.0,False
+weak,rtt_ms,B,O,101.9787,101.0363,Welch (Cohen d),0.5906,0.2462,1.0,False
+weak,rtt_ms,B,I,101.9787,102.5298,Mann-Whitney (Cliff delta),0.8501,0.06,1.0,False
+weak,rtt_ms,W,O,101.596,101.0363,Welch (Cohen d),0.6868,0.1835,1.0,False
+weak,rtt_ms,W,I,101.596,102.5298,Mann-Whitney (Cliff delta),0.5205,-0.18,1.0,False
+weak,rtt_ms,O,I,101.0363,102.5298,Mann-Whitney (Cliff delta),0.1859,-0.36,1.0,False
+weak,tcp_down_mbps,B,W,1.8031,1.3908,Welch (Cohen d),0.2291,0.5576,0.4581,False
+weak,tcp_down_mbps,B,O,1.8031,1.1741,Welch (Cohen d),0.0493,0.9626,0.1973,False
+weak,tcp_down_mbps,B,I,1.8031,0.8596,Welch (Cohen d),0.0051,1.5521,0.0305,True
+weak,tcp_down_mbps,W,O,1.3908,1.1741,Welch (Cohen d),0.4025,0.3848,0.4581,False
+weak,tcp_down_mbps,W,I,1.3908,0.8596,Welch (Cohen d),0.0376,1.0423,0.1878,False
+weak,tcp_down_mbps,O,I,1.1741,0.8596,Welch (Cohen d),0.0792,0.8407,0.2375,False
+weak,tcp_up_mbps,B,W,1.5066,1.1725,Welch (Cohen d),0.2791,0.5012,1.0,False
+weak,tcp_up_mbps,B,O,1.5066,1.0899,Welch (Cohen d),0.0588,0.9099,0.3528,False
+weak,tcp_up_mbps,B,I,1.5066,1.2115,Welch (Cohen d),0.1973,0.5994,0.9866,False
+weak,tcp_up_mbps,W,O,1.1725,1.0899,Welch (Cohen d),0.7663,0.1358,1.0,False
+weak,tcp_up_mbps,W,I,1.1725,1.2115,Welch (Cohen d),0.8926,-0.0614,1.0,False
+weak,tcp_up_mbps,O,I,1.0899,1.2115,Welch (Cohen d),0.5161,-0.2965,1.0,False
+weak,udp_jitter_ms,B,W,1.9821,2.2535,Welch (Cohen d),0.2284,-0.5666,1.0,False
+weak,udp_jitter_ms,B,O,1.9821,2.0408,Welch (Cohen d),0.67,-0.1939,1.0,False
+weak,udp_jitter_ms,B,I,1.9821,2.1701,Welch (Cohen d),0.2684,-0.5139,1.0,False
+weak,udp_jitter_ms,W,O,2.2535,2.0408,Welch (Cohen d),0.3544,0.4287,1.0,False
+weak,udp_jitter_ms,W,I,2.2535,2.1701,Welch (Cohen d),0.7328,0.1554,1.0,False
+weak,udp_jitter_ms,O,I,2.0408,2.1701,Welch (Cohen d),0.4666,-0.3332,1.0,False
+weak,udp_loss_pct,B,W,2.1686,2.1336,Mann-Whitney (Cliff delta),0.8499,-0.06,1.0,False
+weak,udp_loss_pct,B,O,2.1686,2.0204,Mann-Whitney (Cliff delta),0.6772,0.12,1.0,False
+weak,udp_loss_pct,B,I,2.1686,1.9715,Mann-Whitney (Cliff delta),0.3068,0.28,1.0,False
+weak,udp_loss_pct,W,O,2.1336,2.0204,Welch (Cohen d),0.3757,0.4105,1.0,False
+weak,udp_loss_pct,W,I,2.1336,1.9715,Welch (Cohen d),0.1593,0.6652,0.9557,False
+weak,udp_loss_pct,O,I,2.0204,1.9715,Welch (Cohen d),0.7433,0.1488,1.0,False
