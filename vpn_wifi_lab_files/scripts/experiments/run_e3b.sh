@@ -16,10 +16,15 @@ sysctl -qw net.ipv4.conf.$IF.promote_secondaries=1
 date +%s.%N > /tmp/e3b_event.txt
 ip addr add 10.10.0.11/24 dev $IF
 ip addr del 10.10.0.10/24 dev $IF
+VIP=$(ip -4 -o addr show | grep -o "10\.30\.0\.[0-9]*" | head -1)
+if [ -n "$VIP" ]; then
+  setsid nohup sh -c "for i in \$(seq 1 300); do ip route replace 10.20.0.2/32 via 10.10.0.254 dev $IF src 10.10.0.11 2>/dev/null; ip route replace 0.0.0.0/1 via 10.10.0.254 dev $IF src $VIP 2>/dev/null; ip route replace 128.0.0.0/1 via 10.10.0.254 dev $IF src $VIP 2>/dev/null; sleep 0.1; done" >/dev/null 2>&1 &
+fi
 EOF
 )
 RESTORE=$(cat <<'EOF'
 #!/bin/sh
+pkill -f "10.20.0.2/32 via" 2>/dev/null
 IF=$(ip -o -4 addr show | grep -F ' 10.10.0.11/' | awk '{print $2}')
 [ -n "$IF" ] && { ip addr add 10.10.0.10/24 dev $IF; ip addr del 10.10.0.11/24 dev $IF; }
 true
